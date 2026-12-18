@@ -32,6 +32,8 @@ juce_generate_juce_header(BassAscend)
 target_sources(BassAscend PRIVATE
     Source/PluginProcessor.cpp
     Source/PluginProcessor.h
+    Source/PluginEditor.cpp
+    Source/PluginEditor.h
 )
 
 target_compile_features(BassAscend PRIVATE cxx_std_17)
